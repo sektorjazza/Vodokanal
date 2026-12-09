@@ -1,0 +1,8 @@
+{
+  "name": "KP_Polytech",
+  "version": 1,
+  "files": [
+    "src/main.c"
+  ],
+  "extra_flags": []
+}
